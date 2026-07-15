@@ -22,5 +22,6 @@ public class Car {
     public void drive(){
         engine.start();
         System.out.println("Car is running...");
+        musicSystem.play();
     }
 }
