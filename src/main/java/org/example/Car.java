@@ -7,11 +7,16 @@ import org.springframework.stereotype.Component;
 public class Car {
 
     private Engine engine;
-
+    private final MusicSystem musicSystem;
 
     @Autowired
     public void setEngine(Engine engine) {
         this.engine = engine;
+    }
+
+    @Autowired
+    public Car(MusicSystem musicSystem) {
+        this.musicSystem = musicSystem;
     }
 
     public void drive(){
