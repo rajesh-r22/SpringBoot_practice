@@ -6,8 +6,13 @@ import org.springframework.stereotype.Component;
 @Component
 public class Car {
 
+//    Setter dependency injection
     private Engine engine;
+
+//    Constructor dependency injection
     private final MusicSystem musicSystem;
+
+//    Field dependency injection
     @Autowired
     private Mood mood;
 
